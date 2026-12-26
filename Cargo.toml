@@ -1,0 +1,12 @@
+[package]
+name = "forgegfx_safezone"
+version = "0.1.0"
+edition = "2021"
+description = 'Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbnails and 1:1 game icons.'
+license = "MIT"
+homepage = "https://forgegfx.org/"
+documentation = "https://forgegfx.org/roblox-thumbnail-size"
+repository = "https://github.com/lyknjharod-oss/forgegfx-safezone"
+readme = "README.md"
+
+[dependencies]

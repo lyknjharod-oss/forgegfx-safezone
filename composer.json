@@ -1,0 +1,24 @@
+{
+  "name": "lyknjharod-oss/forgegfx-safezone",
+  "description": "Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbnails and 1:1 game icons.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://forgegfx.org/",
+  "support": {
+    "docs": "https://forgegfx.org/roblox-thumbnail-size"
+  },
+  "authors": [
+    {
+      "name": "Lyknj Harod",
+      "homepage": "https://forgegfx.org/"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Lyknjharod\\ForgegfxSafezone\\": "src/"
+    }
+  }
+}
